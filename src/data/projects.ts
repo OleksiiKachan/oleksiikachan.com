@@ -14,6 +14,7 @@ export type Project = {
   longDescription: string;
   image: string;
   featured?: boolean;
+  page?: string;
   link?: { url: string; name: string };
   coverImage: string;
   shortStack: Array<string>;
@@ -27,32 +28,35 @@ export type Project = {
   additionalImages?: Array<{ url: string; alt: string }>;
 };
 
-const PROJECTS: Array<Project> = [
-  {
-    id: `wonder-nandu`,
-    title: `Wonder Nandu`,
-    featured: true,
-    shortDescription: `Mobile app that scores wushu routines before competition`,
-    longDescription: `Athletes and coaches build a competition routine and see its difficulty score as they work. The app covers all 11 IWUF events and the 2019 and 2024 rulesets. It applies the competition score limits, lists the possible deductions, and works in English and Chinese. I designed, built and published it.`,
-    image: `/images/projects/wonder-nandu.png`,
-    coverImage: `/images/projects/wonder-nandu.png`,
-    link: {
-      url: `https://apps.apple.com/us/app/wonder-nandu/id6511787720`,
-      name: `View on the App Store`,
-    },
-    shortStack: [`React Native`, `Expo`, `TypeScript`],
-    longStack: [`React Native`, `Expo`, `TypeScript`, `Jest`, `Cypress`],
-    teamSize: `1 person`,
-    client: [],
-    projectType: `development`,
-    settings: { color: `#0a7bd8` },
-    externalResources: [
-      {
-        url: `https://apps.apple.com/us/app/wonder-nandu/id6511787720`,
-        name: `App Store`,
-      },
-    ],
+export const wonderNanduProject: Project = {
+  id: `wonder-nandu`,
+  title: `Wonder Nandu`,
+  featured: true,
+  shortDescription: `Mobile app that scores wushu routines before competition`,
+  longDescription: `Athletes and coaches build a competition routine and see its difficulty score as they work. The app covers all 11 IWUF events and the 2019 and 2024 rulesets. It applies the competition score limits, lists the possible deductions, and works in English and Chinese. I designed, built and published it.`,
+  image: `/images/projects/wonder-nandu.png`,
+  coverImage: `/images/projects/wonder-nandu.png`,
+  page: `/projects/wonder-nandu`,
+  link: {
+    url: `https://apps.apple.com/us/app/wonder-nandu/id6511787720`,
+    name: `View on the App Store`,
   },
+  shortStack: [`React Native`, `Expo`, `TypeScript`],
+  longStack: [`React Native`, `Expo`, `TypeScript`, `Jest`, `Cypress`],
+  teamSize: `1 person`,
+  client: [],
+  projectType: `development`,
+  settings: { color: `#0a7bd8` },
+  externalResources: [
+    {
+      url: `https://apps.apple.com/us/app/wonder-nandu/id6511787720`,
+      name: `App Store`,
+    },
+  ],
+};
+
+const PROJECTS: Array<Project> = [
+  wonderNanduProject,
   {
     id: `nobul-web`,
     title: `Nobul Web Platform`,

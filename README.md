@@ -39,6 +39,7 @@ Open [http://localhost:3000](http://localhost:3000).
 |---|---|
 | `/about` | About / hero |
 | `/projects` | Projects listing |
+| `/projects/wonder-nandu` | Wonder Nandu case study |
 | `/timeline` | Experience timeline |
 
 ## Project Structure
