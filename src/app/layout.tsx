@@ -1,5 +1,5 @@
 import Client from 'client';
-import { GtmScript, AnalyticsProviders } from 'analytics';
+import { Analytics } from 'analytics';
 import { buildMetadata } from 'lib/metadata';
 
 import 'styles/globals.scss';
@@ -17,8 +17,7 @@ type RootLayoutProps = {
 const RootLayout = ({ children }: RootLayoutProps) => (
   <html lang="en">
     <body id="root">
-      <GtmScript />
-      <AnalyticsProviders />
+      <Analytics />
       <Client>{children}</Client>
     </body>
   </html>
