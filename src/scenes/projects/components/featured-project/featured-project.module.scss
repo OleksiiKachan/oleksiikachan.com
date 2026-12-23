@@ -59,13 +59,25 @@
     font-size: 1.6rem;
     font-weight: bold;
     padding: 12px 20px;
-    background-color: var(--color-gold);
-    color: var(--color-black);
-    transition: background-color 0.3s ease-in-out;
+    border: 2px solid var(--color-gold);
+    transition: all 0.3s ease-in-out;
 
+    &:first-child,
     &:hover {
-      background-color: var(--color-white);
+      background-color: var(--color-gold);
+      color: var(--color-black);
     }
+
+    &:first-child:hover {
+      background-color: var(--color-white);
+      border-color: var(--color-white);
+    }
+  }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
   }
 
   @media only screen and (max-width: #{bp.$tablet-max-breakpoint}) {

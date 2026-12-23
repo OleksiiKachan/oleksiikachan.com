@@ -18,4 +18,13 @@ describe(`Projects page`, () => {
       `https://apps.apple.com/us/app/wonder-nandu/id6511787720`
     );
   });
+
+  it(`links Wonder Nandu to its own page`, () => {
+    render(<ProjectsPage />);
+
+    expect(screen.getByRole(`link`, { name: `Read more` })).toHaveAttribute(
+      `href`,
+      `/projects/wonder-nandu`
+    );
+  });
 });

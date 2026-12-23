@@ -13,6 +13,7 @@ type ProjectsProps = {
       longDescription: string;
       image: string;
       featured?: boolean;
+      page?: string;
       link?: { url: string; name: string };
     }>;
   };
