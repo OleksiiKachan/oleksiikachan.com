@@ -11,13 +11,11 @@ const mockCertifications = [
     name: `Apollo Graph Developer`,
     issuer: `Apollo GraphQL`,
     year: 2025,
-    category: `tech` as const,
   },
   {
     name: `PADI Open Water Diver`,
     issuer: `PADI`,
     year: 2022,
-    category: `other` as const,
   },
 ];
 
@@ -43,7 +41,7 @@ describe(`BeyondCodeSection`, () => {
     expect(screen.getByText(`VP of Technical — WushuCanada`)).toBeTruthy();
   });
 
-  it(`renders only other certifications`, () => {
+  it(`renders every certification it receives`, () => {
     render(
       <BeyondCodeSection
         roles={mockRoles}
@@ -51,6 +49,6 @@ describe(`BeyondCodeSection`, () => {
       />
     );
     expect(screen.getByText(`PADI Open Water Diver`)).toBeTruthy();
-    expect(screen.queryByText(`Apollo Graph Developer`)).toBeNull();
+    expect(screen.getByText(`Apollo Graph Developer`)).toBeTruthy();
   });
 });

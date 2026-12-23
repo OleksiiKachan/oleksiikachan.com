@@ -21,12 +21,12 @@ const About = ({ data }: AboutProps) => {
       </div>
       <div className={styles.sections}>
         <EngineeringSection
-          skills={data.skills}
-          certifications={data.certifications}
+          skills={data.engineering.skills}
+          certifications={data.engineering.certifications}
         />
         <BeyondCodeSection
-          roles={data.roles}
-          certifications={data.certifications}
+          roles={data.beyondCode.roles}
+          certifications={data.beyondCode.certifications}
         />
       </div>
       <ul className={styles.socialMedia}>

@@ -13,13 +13,11 @@ const EngineeringSection = ({
   skills,
   certifications,
 }: EngineeringSectionProps) => {
-  const techCerts = certifications.filter((c) => c.category === `tech`);
-
   return (
     <section className={styles.panel}>
       <p className={styles.eyebrow}>{`ENGINEERING`}</p>
       <Skills skills={skills} />
-      <Certifications certifications={techCerts} />
+      <Certifications certifications={certifications} />
     </section>
   );
 };

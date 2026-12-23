@@ -12,8 +12,6 @@ const BeyondCodeSection = ({
   roles,
   certifications,
 }: BeyondCodeSectionProps) => {
-  const otherCerts = certifications.filter((c) => c.category === `other`);
-
   return (
     <section className={styles.container}>
       <p className={styles.eyebrow}>{`BEYOND CODE`}</p>
@@ -24,7 +22,7 @@ const BeyondCodeSection = ({
           >{`${role.title} — ${role.org}`}</li>
         ))}
       </ul>
-      <Certifications certifications={otherCerts} />
+      <Certifications certifications={certifications} />
     </section>
   );
 };
