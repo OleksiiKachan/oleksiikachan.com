@@ -1,5 +1,6 @@
 import { buildMetadata } from 'lib/metadata';
-import NotFoundScene from 'scenes/not-found';
+import { getProjects } from 'data/projects';
+import ProjectsScene from 'scenes/projects';
 
 export const metadata = buildMetadata({
   suffix: `Case Studies`,
@@ -7,5 +8,8 @@ export const metadata = buildMetadata({
   path: `/projects`,
 });
 
-const ProjectsPage = () => <NotFoundScene />;
+const ProjectsPage = () => (
+  <ProjectsScene data={{ title: `Projects`, projects: getProjects() }} />
+);
+
 export default ProjectsPage;

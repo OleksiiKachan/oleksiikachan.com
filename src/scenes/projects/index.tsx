@@ -11,6 +11,7 @@ type ProjectsProps = {
       title: string;
       shortDescription: string;
       image: string;
+      link?: { url: string; name: string };
     }>;
   };
 };
@@ -34,7 +35,11 @@ const Projects = ({ data: { title, projects } }: ProjectsProps) => {
               <hgroup>
                 <h2>{item.title}</h2>
                 <p>{item.shortDescription}</p>
-                <Link href={`/projects/${item.id}`}>{`See details`}</Link>
+                {item.link && (
+                  <Link href={item.link.url} target="_blank">
+                    {item.link.name}
+                  </Link>
+                )}
               </hgroup>
             </article>
           </li>
