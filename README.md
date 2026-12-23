@@ -51,7 +51,6 @@ src/
 ├── data/         # Hardcoded content (about, projects, timeline)
 ├── config/       # App config (animations, navigation)
 ├── analytics/    # GTM, bot detection
-├── client/       # Client utilities (breakpoints, context)
 ├── lib/          # Utility functions
 └── styles/       # SASS variables and breakpoints
 ```
