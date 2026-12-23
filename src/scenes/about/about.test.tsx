@@ -17,6 +17,7 @@ const sample = {
     roles: [{ title: `Coach`, org: `Sample Club` }],
     certifications: [{ name: `Rescue Diver`, issuer: `PADI`, year: 2022 }],
   },
+  email: `someone@example.com`,
   links: [],
 };
 
@@ -34,5 +35,13 @@ describe(`About`, () => {
     expect(engineering.queryByText(`Rescue Diver`)).toBeNull();
     expect(beyondCode.getByText(`Rescue Diver`)).toBeInTheDocument();
     expect(beyondCode.queryByText(`GraphQL Course`)).toBeNull();
+  });
+
+  it(`offers an email link`, () => {
+    render(<About data={sample} />);
+
+    expect(
+      screen.getByRole(`link`, { name: `someone@example.com` })
+    ).toHaveAttribute(`href`, `mailto:someone@example.com`);
   });
 });
