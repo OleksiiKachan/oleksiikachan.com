@@ -218,6 +218,3 @@ const PROJECTS: Array<Project> = [
 ];
 
 export const getProjects = (): Array<Project> => PROJECTS;
-
-export const getProjectById = (id: string): Project | undefined =>
-  PROJECTS.find((p) => p.id === id);
