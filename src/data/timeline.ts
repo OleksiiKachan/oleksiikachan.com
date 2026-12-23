@@ -1,19 +1,24 @@
 import type { ProjectId } from 'data/projects';
 
+export type Period = {
+  start: number;
+  end: number | `present`;
+};
+
 export type EducationEntry = {
   id: string;
   school: string;
   degree: string;
   department: string;
   program: string;
-  dates: string;
+  period: Period;
 };
 
 export type ExperienceEntry = {
   id: string;
   company: string;
   position: string;
-  dates: string;
+  period: Period;
   responsibilities: Array<string>;
   projectIds?: Array<ProjectId>;
 };
@@ -25,7 +30,7 @@ export const education: ReadonlyArray<EducationEntry> = [
     degree: `Bachelor of Software Engineering`,
     department: `Faculty of Informatics and Computer Science, Department of Technical Cybernetics`,
     program: `Software Engineering`,
-    dates: `2013-2017`,
+    period: { start: 2013, end: 2017 },
   },
   {
     id: `humber-degree`,
@@ -33,7 +38,7 @@ export const education: ReadonlyArray<EducationEntry> = [
     degree: `Ontario Graduate Certificate`,
     department: `School of Media Studies & Information Technology`,
     program: `Information Technology Solutions`,
-    dates: `2017-2019`,
+    period: { start: 2017, end: 2019 },
   },
 ];
 
@@ -42,7 +47,7 @@ export const experience: ReadonlyArray<ExperienceEntry> = [
     id: `kontynium-treyd`,
     company: `Ltd. "Kontynium-Treyd"`,
     position: `Technician Programmer of administrative and economic department`,
-    dates: `2014`,
+    period: { start: 2014, end: 2014 },
     responsibilities: [
       `System administration of the enterprise using 1C: Enterprise (ERP-like platform)`,
       `Maintenance of computers, peripheral and specialized equipment (common printers, Zebra printers, electronic scales, fiscal cash registers, etc.)`,
@@ -52,7 +57,7 @@ export const experience: ReadonlyArray<ExperienceEntry> = [
     id: `rloop`,
     company: `rLoop Incorporated`,
     position: `Software and Systems Engineer`,
-    dates: `2016-2017`,
+    period: { start: 2016, end: 2017 },
     responsibilities: [
       `Software and Systems engineer in rLoop Inc as a team member for SpaceX Hyperloop Contest`,
       `Create & maintain design documentation (e.g. Final Design Report)`,
@@ -67,7 +72,7 @@ export const experience: ReadonlyArray<ExperienceEntry> = [
     id: `olsom`,
     company: `OLSOM L.L.C`,
     position: `Software Engineer`,
-    dates: `2017`,
+    period: { start: 2017, end: 2017 },
     responsibilities: [
       `Development and maintenance of the company's products: AGW Automitive Manufacturing Solution; TDM (Tools Data Manager) for automotive industry`,
       `Development and maintenance of the client projects based on company's products (1-3-tier automotive manufacturers (Volkswagen, Opel, Tesla, etc.)`,
@@ -80,7 +85,7 @@ export const experience: ReadonlyArray<ExperienceEntry> = [
     id: `nobul`,
     company: `Nobul Technologies`,
     position: `Software Developer`,
-    dates: `2019 - 2023`,
+    period: { start: 2019, end: 2023 },
     responsibilities: [
       `Worked closely with the product team on new features`,
       `Created and implemented a custom A/B testing engine with strapi CMS and React`,
@@ -96,14 +101,14 @@ export const experience: ReadonlyArray<ExperienceEntry> = [
     id: `humber-prof`,
     company: `The Humber Institute of Technology and Advanced Learning`,
     position: `Part-Time Professor`,
-    dates: `2022-2023`,
+    period: { start: 2022, end: 2023 },
     responsibilities: [`Teaching XML and JS course`],
   },
   {
     id: `flowspace`,
     company: `Flowspace`,
     position: `Senior Software Engineer`,
-    dates: `Since 2023`,
+    period: { start: 2023, end: `present` },
     responsibilities: [
       `Full-stack feature development across React/TypeScript frontend and Ruby on Rails backend`,
       `System architecture design and cross-team technical planning`,
