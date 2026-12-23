@@ -25,12 +25,6 @@
       "analytics/*": [
         "./src/analytics/*"
       ],
-      "client": [
-        "./src/client"
-      ],
-      "client/*": [
-        "./src/client/*"
-      ],
       "components/*": [
         "./src/components/*"
       ],
@@ -39,9 +33,6 @@
       ],
       "data/*": [
         "./src/data/*"
-      ],
-      "layout/*": [
-        "./src/layout/*"
       ],
       "lib/*": [
         "./src/lib/*"

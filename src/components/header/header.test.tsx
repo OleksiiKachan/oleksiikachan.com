@@ -2,7 +2,7 @@ import { act } from 'react';
 import { hydrateRoot } from 'react-dom/client';
 import { renderToString } from 'react-dom/server';
 import { describe, it, expect, vi, afterEach } from 'vitest';
-import Client from 'client';
+import Header from 'components/header';
 
 const PHONE_WIDTH = 375;
 
@@ -28,10 +28,10 @@ afterEach(() => {
   vi.restoreAllMocks();
 });
 
-describe(`Client`, () => {
+describe(`Header`, () => {
   it(`hydrates on a phone without a mismatch`, async () => {
     const container = document.createElement(`div`);
-    container.innerHTML = renderOnServer(<Client>content</Client>);
+    container.innerHTML = renderOnServer(<Header />);
 
     vi.stubGlobal(`IS_REACT_ACT_ENVIRONMENT`, true);
     vi.stubGlobal(`matchMedia`, (query: string) => ({
@@ -43,9 +43,7 @@ describe(`Client`, () => {
     const reportedMismatch = vi
       .spyOn(console, `error`)
       .mockImplementation(() => {});
-    const root = await act(async () =>
-      hydrateRoot(container, <Client>content</Client>)
-    );
+    const root = await act(async () => hydrateRoot(container, <Header />));
 
     expect(reportedMismatch).not.toHaveBeenCalled();
     act(() => root.unmount());

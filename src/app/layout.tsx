@@ -1,8 +1,9 @@
-import Client from 'client';
 import { Analytics } from 'analytics';
+import Header from 'components/header';
 import { buildMetadata } from 'lib/metadata';
 
 import 'styles/globals.scss';
+import styles from './layout.module.scss';
 
 export const metadata = buildMetadata({
   suffix: `Software Developer`,
@@ -18,7 +19,8 @@ const RootLayout = ({ children }: RootLayoutProps) => (
   <html lang="en">
     <body id="root">
       <Analytics />
-      <Client>{children}</Client>
+      <Header />
+      <main className={styles.content}>{children}</main>
     </body>
   </html>
 );
