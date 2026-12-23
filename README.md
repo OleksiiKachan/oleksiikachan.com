@@ -39,7 +39,6 @@ Open [http://localhost:3000](http://localhost:3000).
 |---|---|
 | `/about` | About / hero |
 | `/projects` | Projects listing |
-| `/projects/[id]` | Project detail |
 | `/timeline` | Experience timeline |
 
 ## Project Structure
