@@ -7,6 +7,7 @@ export const metadata = buildMetadata({
   suffix: wonderNanduProject.title,
   description: wonderNanduProject.shortDescription,
   path: `/projects/wonder-nandu`,
+  shareImage: `/images/share/wonder-nandu.png`,
 });
 
 const WonderNanduPage = () => (

@@ -16,10 +16,15 @@ describe(`buildMetadata`, () => {
     expect(result.openGraph).toBeDefined();
     expect(result.openGraph?.title).toBe(`Oleksii Kachan | About`);
     expect(result.openGraph?.description).toBe(`My description`);
-    expect(result.openGraph?.url).toBe(`https://oleksiikachan.com/about`);
-    expect(result.openGraph?.images).toContain(
-      `https://res.cloudinary.com/oleksiikachan/image/upload/v1546142703/portfolio/images/logo/logo_portrait_dark.svg`
-    );
+    expect(result.openGraph?.url).toBe(`https://www.oleksiikachan.com/about`);
+    expect(result.openGraph?.images).toEqual([
+      {
+        url: `https://www.oleksiikachan.com/images/share/default.png`,
+        width: 1200,
+        height: 630,
+        alt: `Oleksii Kachan | About`,
+      },
+    ]);
   });
 
   it(`without path: the share card matches the page and has no url`, () => {
@@ -38,17 +43,17 @@ describe(`buildMetadata`, () => {
     expect(result.openGraph?.title).toBe(`Oleksii Kachan | Software Developer`);
   });
 
-  it(`with explicit ogImage: uses override instead of default logo`, () => {
-    const customImage = `https://example.com/custom.jpg`;
+  it(`with its own share image: uses it instead of the default`, () => {
     const result = buildMetadata({
       suffix: `Project`,
       description: `A project`,
       path: `/projects/foo`,
-      ogImage: customImage,
+      shareImage: `/images/share/foo.png`,
     });
-    expect(result.openGraph?.images).toContain(customImage);
-    expect(result.openGraph?.images).not.toContain(
-      `https://res.cloudinary.com/oleksiikachan/image/upload/v1546142703/portfolio/images/logo/logo_portrait_dark.svg`
-    );
+    expect(result.openGraph?.images).toEqual([
+      expect.objectContaining({
+        url: `https://www.oleksiikachan.com/images/share/foo.png`,
+      }),
+    ]);
   });
 });
