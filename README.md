@@ -52,7 +52,6 @@ src/
 ├── config/       # App config (animations, navigation)
 ├── analytics/    # GTM, bot detection
 ├── client/       # Client utilities (breakpoints, context)
-├── hooks/        # React hooks
 ├── lib/          # Utility functions
 └── styles/       # SASS variables and breakpoints
 ```
