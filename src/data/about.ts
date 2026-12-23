@@ -40,7 +40,7 @@ export const about: AboutData = {
   company: `Flowspace`,
   location: `Toronto, Canada`,
   image: `https://res.cloudinary.com/oleksiikachan/image/upload/v1674426534/portfolio/images/main-photo.jpg`,
-  intro: `Hi, I'm **Oleksii Kachan** — a full stack software engineer based in Toronto.\n\nI currently work at **Flowspace**, building scalable tools for logistics and warehouse management. My expertise spans **TypeScript**, **React**, **SQL**, and **Node.js**, with experience across both B2C and enterprise products.\n\nBeyond engineering, I taught **JavaScript** at **Humber College** — helping the next generation of developers sharpen their skills. Outside work, I'm VP of Technical at **WushuCanada** and VP of Competition at **WushuOntario**, where I bring the same systems-thinking approach to sports administration.`,
+  intro: `Hi, I'm **Oleksii Kachan** — a full stack software engineer based in Toronto.\n\nI currently work at **Flowspace**, building scalable tools for logistics and warehouse management. My expertise spans **TypeScript**, **React**, **SQL**, and **Node.js**, with experience across both B2C and enterprise products.\n\nBeyond engineering, I taught **JavaScript** at **Humber College** — helping the next generation of developers sharpen their skills. Outside work, I'm VP of Technical at **WushuCanada** and VP of Competition at **WushuOntario**, where I bring the same systems-thinking approach to sports administration. I also created **Wonder Nandu**, a mobile app that scores wushu routines before competition.`,
   engineering: {
     skills: [
       `TypeScript`,

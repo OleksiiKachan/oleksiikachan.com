@@ -44,6 +44,18 @@ export const education: ReadonlyArray<EducationEntry> = [
 
 export const experience: ReadonlyArray<ExperienceEntry> = [
   {
+    id: `wonder-nandu`,
+    company: `Wonder Nandu`,
+    position: `Creator`,
+    period: { start: 2024, end: `present` },
+    responsibilities: [
+      `Designed, built and published a mobile app that scores wushu routines before competition`,
+      `Covers all 11 IWUF events and the 2019 and 2024 rulesets`,
+      `Applies the competition score limits and lists the possible deductions`,
+      `Works in English and Chinese`,
+    ],
+  },
+  {
     id: `kontynium-treyd`,
     company: `Ltd. "Kontynium-Treyd"`,
     position: `Technician Programmer of administrative and economic department`,
