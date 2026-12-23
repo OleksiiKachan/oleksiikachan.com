@@ -221,7 +221,7 @@ const PROJECTS: Array<Project> = [
   {
     id: `rpod`,
     title: `Hyperloop rPod`,
-    shortDescription: `I was a part of open-sourced, crowdfouded project rLoop as a SpaceX Hyperloop Contest contestant.`,
+    shortDescription: `I was a part of open-sourced, crowdfunded project rLoop as a SpaceX Hyperloop Contest contestant.`,
     longDescription: `Hyperloop is a conceptual, high-speed transportation system initially proposed by Elon Musk. The concept consists of passenger and cargo pods being propelled at up to 760 mph in a low pressure tube using sustainable and cost-efficient energy. rLoop is open-sourced, crowd-sourced & crowd-funded community.`,
     image: `https://res.cloudinary.com/oleksiikachan/image/upload/v1563610189/portfolio/images/projects/rpod/card.png`,
     coverImage: `https://res.cloudinary.com/oleksiikachan/image/upload/v1557599880/portfolio/images/projects/rpod/cover.png`,

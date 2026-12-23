@@ -104,7 +104,7 @@ export const experience: ReadonlyArray<ExperienceEntry> = [
       `Together with another developer, migrated the entire frontend from vanilla React to NextJS`,
       `Improved deployment process by cutting time from more than 7 minutes to under 5 minutes`,
       `Developed custom DevOps tool called "Plumber" which is integrated with github, jira, slack, GCP`,
-      `Sole owner/developer for out CMS - Strapi`,
+      `Sole owner/developer for our CMS - Strapi`,
       `Developed, maintained, and integrated all the analytics tools - Universal GA, GA4, GTM, Fullstory, Sentry, Criteo, Google Ads, Facebook Pixel, Twitter Pixel, Quora Pixel, Qualaroo, Trustpilot`,
     ],
     projectIds: [`nobul-web`, `nobul-plumber`, `nobul-ab-testing`],
