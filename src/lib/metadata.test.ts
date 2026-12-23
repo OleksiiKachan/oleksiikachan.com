@@ -22,9 +22,20 @@ describe(`buildMetadata`, () => {
     );
   });
 
-  it(`without path: no openGraph key`, () => {
+  it(`without path: the share card matches the page and has no url`, () => {
     const result = buildMetadata({ suffix: `404`, description: `Not found` });
-    expect(result.openGraph).toBeUndefined();
+    expect(result.openGraph?.title).toBe(`Oleksii Kachan | 404`);
+    expect(result.openGraph?.description).toBe(`Not found`);
+    expect(result.openGraph).not.toHaveProperty(`url`);
+  });
+
+  it(`without suffix and description: uses the site defaults`, () => {
+    const result = buildMetadata({ path: `/about` });
+    expect(result.title).toBe(`Oleksii Kachan | Software Developer`);
+    expect(result.description).toBe(
+      `My name is Oleksii Kachan and I'm a software developer`
+    );
+    expect(result.openGraph?.title).toBe(`Oleksii Kachan | Software Developer`);
   });
 
   it(`with explicit ogImage: uses override instead of default logo`, () => {
