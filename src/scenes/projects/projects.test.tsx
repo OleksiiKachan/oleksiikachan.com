@@ -1,36 +1,56 @@
 import { describe, it, expect } from 'vitest';
-import { render, screen } from '@testing-library/react';
+import { render, screen, within } from '@testing-library/react';
 import Projects from 'scenes/projects';
 
-const sampleProject = {
-  id: `sample`,
-  title: `Sample Project`,
-  shortDescription: `A sample`,
-  image: `https://res.cloudinary.com/oleksiikachan/image/upload/sample.png`,
+const project = (id: string, title: string) => ({
+  id,
+  title,
+  shortDescription: `${title} in short`,
+  longDescription: `${title} in full`,
+  image: `https://res.cloudinary.com/oleksiikachan/image/upload/${id}.png`,
+});
+
+const featured = {
+  ...project(`main`, `Main Project`),
+  featured: true,
+  link: { url: `https://example.com/app`, name: `View the app` },
 };
 
 describe(`Projects`, () => {
-  it(`links a card to the project when the project has a link`, () => {
-    const link = { url: `https://example.com/app`, name: `View the app` };
+  it(`shows the featured project once, above the list, with its full text and link`, () => {
     render(
       <Projects
-        data={{ title: `Projects`, projects: [{ ...sampleProject, link }] }}
+        data={{
+          title: `Projects`,
+          projects: [project(`other`, `Other Project`), featured],
+        }}
       />
     );
 
-    expect(screen.getByRole(`link`, { name: `View the app` })).toHaveAttribute(
-      `href`,
-      `https://example.com/app`
-    );
+    const [first, ...rest] = screen.getAllByRole(`article`);
+
+    expect(
+      within(first).getByRole(`heading`, { name: `Main Project` })
+    ).toBeInTheDocument();
+    expect(within(first).getByText(`Main Project in full`)).toBeInTheDocument();
+    expect(
+      within(first).getByRole(`link`, { name: `View the app` })
+    ).toHaveAttribute(`href`, `https://example.com/app`);
+    expect(rest).toHaveLength(1);
+    expect(
+      within(screen.getByRole(`list`)).queryByText(`Main Project`)
+    ).toBeNull();
   });
 
-  it(`shows a card without a link when the project has none`, () => {
+  it(`lists the other projects without links`, () => {
     render(
-      <Projects data={{ title: `Projects`, projects: [sampleProject] }} />
+      <Projects
+        data={{ title: `Projects`, projects: [project(`other`, `Other`)] }}
+      />
     );
 
     expect(
-      screen.getByRole(`heading`, { name: `Sample Project` })
+      within(screen.getByRole(`list`)).getByRole(`heading`, { name: `Other` })
     ).toBeInTheDocument();
     expect(screen.queryByRole(`link`)).toBeNull();
   });

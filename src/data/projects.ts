@@ -13,6 +13,7 @@ export type Project = {
   shortDescription: string;
   longDescription: string;
   image: string;
+  featured?: boolean;
   link?: { url: string; name: string };
   coverImage: string;
   shortStack: Array<string>;
@@ -30,6 +31,7 @@ const PROJECTS: Array<Project> = [
   {
     id: `wonder-nandu`,
     title: `Wonder Nandu`,
+    featured: true,
     shortDescription: `Mobile app that scores wushu routines before competition`,
     longDescription: `Athletes and coaches build a competition routine and see its difficulty score as they work. The app covers all 11 IWUF events and the 2019 and 2024 rulesets. It applies the competition score limits, lists the possible deductions, and works in English and Chinese. I designed, built and published it.`,
     image: `/images/projects/wonder-nandu.png`,

@@ -33,9 +33,11 @@
   position: relative;
 
   img {
+    display: block;
     object-fit: cover;
     width: 100%;
-    height: 100%;
+    height: auto;
+    aspect-ratio: 5 / 3;
   }
 
   &:before {
@@ -86,38 +88,6 @@
     p {
       margin: 15px 0;
       font-size: 1.6rem;
-    }
-
-    a {
-      font-size: 1.6rem;
-      font-weight: bold;
-      padding: 10px 15px;
-      transition: all 0.3s ease-in-out;
-      position: relative;
-
-      &:before {
-        position: absolute;
-        border: 2px solid var(--color-gold);
-        display: block;
-        content: '';
-        top: 0;
-        left: 0;
-        right: 0;
-        bottom: 0;
-        transition: all 0.3s ease-in-out;
-      }
-
-      &:hover {
-        background-color: var(--color-gold);
-        color: var(--color-black);
-
-        &:before {
-          border: 2px solid var(--color-grey);
-          transform: scaleX(1.1) scaleY(0.8) translateX(4px);
-          transform: translateX(4px) translateY(4px);
-          transform-origin: left top;
-        }
-      }
     }
   }
 }
