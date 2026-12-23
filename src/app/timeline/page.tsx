@@ -1,4 +1,6 @@
 import { buildMetadata } from 'lib/metadata';
+import { getProjects } from 'data/projects';
+import { education, experience } from 'data/timeline';
 import { buildTimeline } from 'lib/timeline';
 import TimelineScene from 'scenes/timeline';
 
@@ -9,7 +11,11 @@ export const metadata = buildMetadata({
 });
 
 const TimelinePage = async () => {
-  const entries = buildTimeline();
+  const entries = buildTimeline({
+    education,
+    experience,
+    projects: getProjects(),
+  });
 
   return <TimelineScene title="Timeline" entries={entries} />;
 };
