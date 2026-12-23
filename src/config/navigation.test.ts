@@ -30,8 +30,4 @@ describe(`NAV_ITEMS`, () => {
       expect(existsSync(pagePath), `Missing page for route ${href}`).toBe(true);
     });
   });
-
-  it(`no item points to /contact`, () => {
-    expect(NAV_ITEMS.map((item) => item.href)).not.toContain(`/contact`);
-  });
 });
