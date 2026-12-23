@@ -1,20 +1,13 @@
-'use client';
-
 import Image from 'next/image';
 import Link from 'next/link';
 
-import NavButton from 'components/navigation-button';
-import Navigation from 'components/navigation';
-import useToggle from 'hooks/useToggle';
+import Menu from 'components/menu';
 
 import styles from './header.module.scss';
 
 const Header = () => {
-  const [_opened, toggleNavigation] = useToggle(false);
-
   return (
     <header className={styles.container}>
-      <Navigation opened={_opened} onClick={toggleNavigation} />
       <Link href="/">
         <Image
           alt="Home"
@@ -31,7 +24,7 @@ const Header = () => {
           src={`https://res.cloudinary.com/oleksiikachan/image/upload/v1546142703/portfolio/images/logo/logo_square_dark.svg`}
         />
       </Link>
-      <NavButton opened={_opened} onClick={toggleNavigation} />
+      <Menu />
     </header>
   );
 };

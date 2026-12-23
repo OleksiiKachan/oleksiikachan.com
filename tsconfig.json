@@ -40,9 +40,6 @@
       "data/*": [
         "./src/data/*"
       ],
-      "hooks/*": [
-        "./src/hooks/*"
-      ],
       "layout/*": [
         "./src/layout/*"
       ],
