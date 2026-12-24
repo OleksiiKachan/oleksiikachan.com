@@ -9,6 +9,7 @@ describe(`sitemap`, () => {
       `https://www.oleksiikachan.com/projects`,
       `https://www.oleksiikachan.com/timeline`,
       `https://www.oleksiikachan.com/projects/wonder-nandu`,
+      `https://www.oleksiikachan.com/projects/nobul-ab-testing`,
     ]);
   });
 });

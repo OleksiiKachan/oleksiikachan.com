@@ -55,6 +55,29 @@ export const wonderNanduProject: Project = {
   ],
 };
 
+export const nobulAbTestingProject: Project = {
+  id: `nobul-ab-testing`,
+  title: `Nobul A/B Testing Engine`,
+  shortDescription: `Customizable system to run a/b experiments`,
+  longDescription: `Created and implemented a custom A/B testing engine with Strapi CMS and React. This system allows the product team to run experiments and measure their impact on user behavior, enabling data-driven decision making for feature development. Visitors can be split evenly or with a Bayesian distribution.`,
+  page: `/projects/nobul-ab-testing`,
+  image: `https://res.cloudinary.com/oleksiikachan/image/upload/v1674521894/portfolio/images/projects/nobul-ab-testing.png`,
+  coverImage: `https://res.cloudinary.com/oleksiikachan/image/upload/v1674521894/portfolio/images/projects/nobul-ab-testing.png`,
+  shortStack: [`React`, `Strapi`, `JavaScript`],
+  longStack: [
+    `React`,
+    `Strapi`,
+    `JavaScript`,
+    `Google Analytics`,
+    `Custom Analytics`,
+  ],
+  teamSize: `3 people`,
+  client: [{ name: `Nobul Technologies`, url: `https://nobul.com` }],
+  projectType: `development`,
+  settings: { color: `#9c27b0` },
+  externalResources: [{ url: `https://strapi.io`, name: `Strapi CMS` }],
+};
+
 const PROJECTS: Array<Project> = [
   wonderNanduProject,
   {
@@ -105,28 +128,7 @@ const PROJECTS: Array<Project> = [
       { url: `https://github.com`, name: `GitHub Integration` },
     ],
   },
-  {
-    id: `nobul-ab-testing`,
-    title: `Nobul A/B Testing Engine`,
-    shortDescription: `Customizable system to run a/b experiments`,
-    longDescription: `Created and implemented a custom A/B testing engine with Strapi CMS and React. This system allows the product team to run experiments and measure their impact on user behavior, enabling data-driven decision making for feature development.`,
-    image: `https://res.cloudinary.com/oleksiikachan/image/upload/v1674521894/portfolio/images/projects/nobul-ab-testing.png`,
-    coverImage: `https://res.cloudinary.com/oleksiikachan/image/upload/v1674521894/portfolio/images/projects/nobul-ab-testing.png`,
-    shortStack: [`React`, `Strapi`, `JavaScript`, `MongoDB`],
-    longStack: [
-      `React`,
-      `Strapi`,
-      `JavaScript`,
-      `MongoDB`,
-      `Google Analytics`,
-      `Custom Analytics`,
-    ],
-    teamSize: `3 people`,
-    client: [{ name: `Nobul Technologies`, url: `https://nobul.com` }],
-    projectType: `development`,
-    settings: { color: `#9c27b0` },
-    externalResources: [{ url: `https://strapi.io`, name: `Strapi CMS` }],
-  },
+  nobulAbTestingProject,
   {
     id: `agw`,
     title: `OLSOM AGW`,

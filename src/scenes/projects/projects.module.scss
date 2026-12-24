@@ -89,5 +89,18 @@
       margin: 15px 0;
       font-size: 1.6rem;
     }
+
+    a {
+      font-size: 1.6rem;
+      font-weight: bold;
+      border-bottom: 2px solid var(--color-gold);
+
+      // Makes the whole card clickable.
+      &::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+      }
+    }
   }
 }
