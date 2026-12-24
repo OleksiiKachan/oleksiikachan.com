@@ -54,4 +54,23 @@ describe(`Projects`, () => {
     ).toBeInTheDocument();
     expect(screen.queryByRole(`link`)).toBeNull();
   });
+
+  it(`links a listed project to its own page when it has one`, () => {
+    render(
+      <Projects
+        data={{
+          title: `Projects`,
+          projects: [
+            { ...project(`other`, `Other`), page: `/projects/other` },
+            project(`plain`, `Plain`),
+          ],
+        }}
+      />
+    );
+
+    expect(screen.getAllByRole(`link`)).toHaveLength(1);
+    expect(
+      screen.getByRole(`link`, { name: `Read more about Other` })
+    ).toHaveAttribute(`href`, `/projects/other`);
+  });
 });

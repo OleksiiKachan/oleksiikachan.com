@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Link from 'next/link';
 
 import FeaturedProject from './components/featured-project';
 import styles from './projects.module.scss';
@@ -42,6 +43,14 @@ const Projects = ({ data: { title, projects } }: ProjectsProps) => {
               <hgroup>
                 <h2>{item.title}</h2>
                 <p>{item.shortDescription}</p>
+                {item.page && (
+                  <Link
+                    href={item.page}
+                    aria-label={`Read more about ${item.title}`}
+                  >
+                    Read more
+                  </Link>
+                )}
               </hgroup>
             </article>
           </li>
