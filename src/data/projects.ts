@@ -1,5 +1,6 @@
 export type ProjectId =
   | `wonder-nandu`
+  | `wonder-wushu`
   | `nobul-web`
   | `nobul-plumber`
   | `nobul-ab-testing`
@@ -80,6 +81,30 @@ export const nobulAbTestingProject: Project = {
 
 const PROJECTS: Array<Project> = [
   wonderNanduProject,
+  {
+    id: `wonder-wushu`,
+    title: `Wonder Wushu`,
+    shortDescription: `Competition management system, used at the 2025 Canadian Wushu Nationals. Paused.`,
+    longDescription: `A system to run a wushu competition from registration to results: divisions and age categories, schedules and draws, judge and head judge scoring, and result exports. It was used at the 2025 Canadian Wushu Nationals. The project is paused.`,
+    image: `/images/projects/wonder-wushu.png`,
+    coverImage: `/images/projects/wonder-wushu.png`,
+    shortStack: [`Next.js`, `React`, `TypeScript`, `PostgreSQL`],
+    longStack: [
+      `Next.js`,
+      `React`,
+      `TypeScript`,
+      `PostgreSQL`,
+      `Drizzle`,
+      `Firebase`,
+      `Ant Design`,
+      `Cypress`,
+    ],
+    teamSize: `1 person`,
+    client: [],
+    projectType: `development`,
+    settings: { color: `#1d6fb8` },
+    externalResources: [],
+  },
   {
     id: `nobul-web`,
     title: `Nobul Web Platform`,
