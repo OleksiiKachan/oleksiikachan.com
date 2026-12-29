@@ -38,6 +38,9 @@ const About = ({ data }: AboutProps) => {
             <SocialButton type={link.type} href={link.href} />
           </li>
         ))}
+        <li className={styles.email}>
+          <a href={`mailto:${data.email}`}>{data.email}</a>
+        </li>
       </ul>
     </>
   );

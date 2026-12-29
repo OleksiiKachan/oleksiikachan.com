@@ -31,6 +31,7 @@ export type AboutData = {
     roles: ReadonlyArray<Role>;
     certifications: ReadonlyArray<Certification>;
   };
+  email: string;
   links: ReadonlyArray<SocialLink>;
 };
 
@@ -103,6 +104,7 @@ export const about: AboutData = {
       },
     ],
   },
+  email: `hello@oleksiikachan.com`,
   links: [
     { type: `linkedin`, href: `https://www.linkedin.com/in/oleksiikachan/` },
     { type: `github`, href: `https://github.com/OleksiiKachan` },
